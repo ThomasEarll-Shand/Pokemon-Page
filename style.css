@@ -1,0 +1,298 @@
+* {
+    margin: auto;
+}
+
+h1 {
+    margin: 20px;
+    font-size: 3.0em;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Merriweather', serif;
+}
+
+h2 {
+  font-size: 2.0em;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0px 10px;
+  font-family: 'Merriweather', serif;
+}
+
+h3 {
+  font-size: 1.0em;
+  font-weight: 900;
+  font-family: 'Merriweather', serif;
+  margin: 5px;
+}
+
+p {
+    font-family: 'Merriweather', serif;
+    font-size: 0.8em;
+    line-height: 25px;
+    margin: 10px;
+}
+
+.headerimg {
+    width: 100%;
+}
+
+ul.menu {
+  display: flex;
+  flex-direction: row;
+    list-style-type: none;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+.menu li {
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    flex: 1;
+}
+
+.menu li a {
+    display: block;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.menu li a:hover {
+    background-color: #111111;
+}
+
+#background {
+  background-image: url(pictures/BulbaWall.jpg);
+  background-size: contain;
+  background-position: right top;
+  background-repeat: no-repeat;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-container > div {
+  margin: 20px 80px 20px 50px;
+  padding: 50px;
+}
+
+.flex-container h2 {
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.flex-container img {
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+
+
+@media screen and (max-width:600px) {
+  .flex-container {
+    flex-direction: column;
+  }
+  ul.menu {
+  flex-direction: column;
+  width: 100%;
+  }
+  .menu li {
+    flex: none;
+    width: 100%;
+  }
+  .menu li a {
+    width: 100%;
+  }
+} 
+
+
+
+
+
+
+
+footer {
+  background-color: #333333;
+  padding: 20px 20px 40px 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+#first-element {
+  list-style-type: none;
+  display: block;
+  font-family: 'Merriweather', serif;
+  font-size: 1em;
+  text-transform: uppercase;
+  background-color: #111111;
+  border: #111111;
+  width: 200px;
+  height: 30px;
+  justify-content: center;
+  border-radius: 1em;
+}
+
+.who {
+  opacity: 0.2;
+  text-align: center;
+  flex-wrap: wrap;
+  border: 2px solid #111111;
+}
+
+.who:hover {
+  opacity: 1.0;
+  color: #111111;
+}
+
+.special {
+  text-align: center;
+  width: 250px;
+  color: #ffffff;
+  font-size: 1em;
+  font-family: "Merriweather", serif;
+}
+
+.special:hover {
+  color: #111111;
+}
+
+
+.main h2 {
+  font-size: 1.5em;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0px 10px;
+}
+
+
+/* Facts */
+
+
+#content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    height: 520px;
+    text-align: center;
+    margin: 0px 40px 70px;
+    background-color: #fff;
+    border-radius: 5px;
+    transition: .5s;
+    background:url(pictures/Card.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); ;
+}
+
+.face {
+    width: 200px;
+    height: 200px;
+    border: #333333;
+    border-radius: 1px;
+    background-image: url(pictures/Gible.jpg);
+    border-radius: 50%;
+    background-position: center;
+    background-size: contain;
+    margin: 150px auto;
+    animation: 5s linear infinite rotatePic;
+}
+
+@keyframes rotatePic {
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* Types */
+
+.miss {
+  text-align: center;
+  padding-top: 10px;
+}
+
+p.info {
+  text-align: center;
+}
+
+ul.types {
+  list-style-type: none;
+  font-family: 'Merriweather', serif;
+  font-size: 0.9em;
+  line-height: 25px;
+  margin: 30px 10px 40px 10px;
+  text-align: center;
+}
+
+.types li {
+  display: inline-block;
+  margin: 10px;
+}
+
+section {
+  margin: 50px 70px;
+}
+
+
+/* Eevee */
+
+p.eeveetxt {
+    font-family: 'Merriweather', serif;
+    font-size: 0.9em;
+    line-height: 25px;
+    margin: 10px;
+    padding: 0 20px;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+div.gallery-item {
+  margin: 30px 70px;
+  border: 3px solid #ccc;
+  width: 250px;
+}
+
+div.gallery-item:hover {
+  border: 3px solid #ccc;
+  transform: scale(1.1);
+  box-shadow: -40px 0px 70px rgba(0, 0, 0, 0.3);;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+  font-size: 1em;
+  font-family: "Merriweather", serif;
+}
+
+@media screen and (max-width: 650px) {
+  
+}
